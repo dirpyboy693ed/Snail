@@ -1,0 +1,9 @@
+{
+  "id": "ImmortalSnail",
+  "name": "Adds a snail Joker",
+  "author": ["me"],
+  "description": "This mod adds a familiar foe to this game. He's got pros, he's got cons. Run..",
+  "prefix": "ImmortalSnail",
+  "main_file": "ImmortalSnail.lua",
+  "version": "1.0.0"
+}
